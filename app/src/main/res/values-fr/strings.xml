@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MultiIdiomaApp</string>
+    <string name="welcome">Bienvenue</string>
+    <string name="continue_btn">Continuer</string>
+</resources>
